@@ -1,1 +1,1 @@
-Just a footer
+Not just a footer.
